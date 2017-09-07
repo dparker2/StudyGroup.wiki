@@ -1,13 +1,14 @@
 **Major Features**
 
 Account creation  
-Group chat  
-flashcards  
-whiteboards  
+One on One Messaging  
+Group Messaging    
+Flash cards  
+Whiteboards  
   
 **Extra Features**
 
-webcams  
-voice chat  
-direct messaging  
+Webcams  
+Voice Chat  
+  
 
