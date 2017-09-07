@@ -1,10 +1,10 @@
-Major Features:  
+**Major Features:  **
 Account creation  
 Group chat  
 flashcards  
 whiteboards  
   
-extra features:  
+**Extra Features:  **
 webcams  
 voice chat  
 direct messaging  
