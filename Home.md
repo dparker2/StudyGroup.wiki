@@ -6,9 +6,9 @@ Group Messaging
 Flash cards  
 Whiteboards  
   
-**Extra Features**
+**Stretch Goals**
 
-Webcams  
 Voice Chat  
+Webcams
   
 
