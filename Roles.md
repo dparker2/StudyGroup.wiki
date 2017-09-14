@@ -1,6 +1,8 @@
-Garret K - Database
+**User Interface**  
+-Michelle  
+-David
 
-Michelle: UI
-
-Fuller Le: Backend Database/Server
-
+**Backend**  
+-Garret  
+-Juan  
+-Fuller  
