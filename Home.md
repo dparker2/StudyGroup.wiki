@@ -1,7 +1,7 @@
 # StudyGroup - CSCI 150 Fall 2017 Project
 ## 1. Introduction
 ### 1.1 Purpose
-StudyGroup is a desktop application that will allows students to study together no matter where they are.
+StudyGroup is a desktop application that will allows students to study together no matter where they are. This wiki will serve as a collection of requirements for the development of this software. 
 
 ### 1.2 Scope
 Scope here
