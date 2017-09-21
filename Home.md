@@ -14,12 +14,40 @@ Description Stuff
 
 ## 3. Requirements
 ### 3.1 UI Requirements
-Login page, profile page, chat page, study page, etc etc
+Login page, profile page, chat page, study page, etc etc  
+**3.1.1 Login/Create Account Page:**  
+> - First page of window to be displayed to the user.
+> - Must contain appropriate UI to login and create accounts.
+
+**3.1.2 Friends List:**  
+> - Must be an area of UI dedicated to displaying user's friend's list.
+> - DEPENDENT ON: 3.1.1
+
+**3.1.3 Group Page:**  
+> - Must display all users present in group.
+> - Some way to select a study mode.
+
+**3.1.4 Whiteboard Study Area:**  
+> - An area of UI must be able to be drawn in by every user in group.
+> - DEPENDENT ON: 3.1.3
 
 ### 3.2 Functional Requirements 
-**3.2.1 Account Creation:**  
-> - Students will be able to create accounts via username/password  
-> - A basic tutorial will be provided  
+**3.2.1 Server Client Connection:**  
+> - Server must be able receive client communications.
+> - Server must be able to send replies.  
+
+**3.2.2 Server Database Commands:**
+> - Server must be able to use MYSQL to check database contents.
+> - Server must be able to insert/delete into/from database.  
+
+**3.2.3 Account Creation/Login:**  
+> - User must be able to use UI to create accounts.  
+> - User must also be able to use UI to login.  
+> - DEPENDENT ON: 3.2.1 & 3.2.2  
+
+**3.2.4 Group Creation:**
+> - Server must be able to put people into groups and support chat in group.
+> - Database must be able to 
 
 **3.2.2 Peer-To-Peer Chatting:**  
 > - Students will be able to chat with other students  
