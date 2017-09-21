@@ -10,12 +10,14 @@ Scope here
 Summary of rest of wiki
 
 ## 2. Description
-Description stuff
+Description Stuff
 
+## 3. Requirements
+### 3.1 UI Requirements
+Login page, profile page, chat page, study page, etc etc
 
-
-**Features**  
-Account Creation:  
+### 3.2 Functional Requirements 
+***3.2.1 Account Creation:***  
 
     -Students will be able to create accounts via username/password  
     -A basic tutorial will be provided  
