@@ -35,7 +35,14 @@ Login page, profile page, chat page, study page, etc etc
 **3.2.5 White boards:** 
 
     -Students will be able to use a white board in order to provide real time examples and solutions  
-### Performance Requirements
+### 3.3 Performance Requirements
+**3.3.1 Be fast:**  
+> - An example of a performance thing.  
+> - Idk what to put here.  
+
+## 4. Prioritization
+### 4.1 Priority by Role
+Idk maybe like a table or something
 
 
 **Stretch Goals**  
