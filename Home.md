@@ -13,7 +13,7 @@ This wiki first covers an in-depth description of the aspects of the project's s
 
 ## 2. Description
 ### 2.1 Product Components  
-There are three main components to this product: the client, the server, and the database. ![](https://imgur.com/1zCqTWO)
+There are three main components to this product: the client, the server, and the database. ![](https://i.imgur.com/1zCqTWO.png)
 
 ## 3. Requirements
 ### 3.1 UI Requirements
