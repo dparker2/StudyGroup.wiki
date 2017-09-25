@@ -12,7 +12,8 @@ Every user first makes an account and connects their StudyGroup client to the se
 This wiki first covers an in-depth description of the aspects of the project's scope. Sections are broken down to better illustrate the purpose and concept behind the application. In the next section specific design, functional, and performance requirements are presented. These requirements are given with dependencies in mind. This section serves as a reference for the developers to follow during development. Finally, a breakdown of feature priorities are given. This provides the expected flow of the development and testing phases.
 
 ## 2. Description
-Description Stuff
+### 2.1 Product Components  
+There are three main components to this product: the client, the server, and the database. ![](https://imgur.com/1zCqTWO)
 
 ## 3. Requirements
 ### 3.1 UI Requirements
