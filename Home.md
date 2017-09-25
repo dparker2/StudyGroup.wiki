@@ -13,7 +13,17 @@ This wiki first covers an in-depth description of the aspects of the project's s
 
 ## 2. Description
 ### 2.1 Product Components  
-There are three main components to this product: the client, the server, and the database. ![](https://i.imgur.com/1zCqTWO.png)
+There are three main components to this product: the client, the server, and the database.  
+ ![](https://i.imgur.com/1zCqTWO.png)
+  
+**2.1.1 The Client**  
+The client is the user interactive experience. This is the application that users download and is the direct line of interaction for the user with the rest of the components, including other clients. The client has the role of initiating communication with the server. Since the client's responsibility stems from user interaction, a GUI is an essential component of the client and everything else must be built around it. Furthermore, as the direct line to the user, performance is key. For these reasons Qt C++, a powerful GUI development framework, is chosen to expedite these development needs.
+
+**2.1.2 The Server**  
+This component is the intermediary between clients and the database. This software is responsible for processing all requests from all clients, interacting with the database if necessary, and then relaying the relevant communications to the proper clients. The server is always running, listening on a chosen port for incoming TCP packets from clients. A popular language for server-side programming, PHP is chosen to fill this role.
+
+**2.1.3 The Database**  
+MySQL
 
 ## 3. Requirements
 ### 3.1 UI Requirements
