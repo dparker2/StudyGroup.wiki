@@ -76,3 +76,7 @@ Idk maybe like a table or something
 **Stretch Goals**  
   -Voice  
   -Video 
+  -Friends list
+  -A working program
+  -Good grades
+  -Sleep
