@@ -36,9 +36,15 @@ Login page, profile page, chat page, study page, etc etc
 > - Must be an area of UI dedicated to displaying user's friend's list.
 > - DEPENDENT ON: 3.1.1
 
-**3.1.3 Group Page:**  
-> - Must display all users present in group.
-> - Some way to select a study mode.
+**3.1.3 Home Page:**  
+> - Area with list of joined groups.
+> - Buttons to create or join groups.
+> - Welcome/Get Started Tab.
+> - DEPENDENT ON: 3.1.1
+
+**3.1.4 Groups Tab:**
+> - Display list of groups returned from server
+> - DEPENDENT ON: 3.1.3
 
 **3.1.4 Whiteboard Study Area:**  
 > - An area of UI must be able to be drawn in by every user in group.
