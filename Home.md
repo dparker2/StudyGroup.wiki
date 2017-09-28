@@ -62,6 +62,48 @@ TITLE: Download and notify users of new releases
 DESC: When a new/updated version or release of the software is released, the user should recieve an email notifying them. The download of the new release should be done through the group website or a direct link  
 RAT: In order for a user to download a new/update release  
 DEP: FR1  
+  
+ID: FR3  
+TITLE: User registration  
+DESC: Given tht a user has downloaded the software, then the user should be able to register through the client. The user must provide username, passowrd, and email address.  
+RAT: In order for a user to register through the client.  
+DEP: FR1  
+
+ID: FR4  
+TITLE: User log-in  
+DESC: Given that a user has registered, then the user should be able to log in to the client. the log in informatio will be stored in a database and in the future the user will be required to submit their information.  
+RAT: in order for a user to register through the client.  
+DEP: FR1, FR3  
+  
+ID: FR5  
+TITLE: Retrieve password  
+DESC: Given that a user has registered, then the user should be able to retrieve his/her password by email.  
+RAT: In order for a user to retrieve his/her password.  
+DEP: FR1  
+  
+ID: FR6  
+TITLE: Group join  
+DESC: A user should be able to access any public groups, or any private groups by using a password. The groups will by default have a chatroom, a whiteboard, and flashcards.  
+RAT: In order for a user to join a group.  
+DEP: FR4  
+  
+ID: FR7  
+TITLE: Public groups  
+DESC: A user should be able to join any group listed under 'public' from the main page of the client by left clicking on the groups name.  
+RAT: In order for a user to join a public group.  
+DEP: FR6  
+
+ID: FR8  
+TITLE: Private groups  
+DESC: A user should be able to join a private group, listed underneath public groups, by left clicking on the group name and entering the password for that group.  
+RAT: In order for a user to join a private group  
+DEP: FR6  
+  
+ID: FR9  
+TITLE: Searching for a group  
+DESC: There should be a search bar on the starting client page a user can interact with. by entering a username or a keyword, the user can limit the list of groups as they desire.  
+RAT: In order for a user to search for a group.  
+DEP: FR6
 
 **3.2.1 Server Client Connection:**  
 > - Server must be able receive client communications.
