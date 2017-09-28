@@ -51,11 +51,17 @@ Login page, profile page, chat page, study page, etc etc
 > - DEPENDENT ON: 3.1.3
 
 ### 3.2 Functional Requirements 
-ID: FR1
-TITLE: Download desktop software
-DESC: A user should be able to download the software through either a direct download link or through the group website.
-RAT: in order for a user to download the software
-DEP: None
+ID: FR1  
+TITLE: Download desktop software  
+DESC: A user should be able to download the software through either a direct download link or through the group website.  
+RAT: in order for a user to download the software  
+DEP: None  
+  
+ID: FR2  
+TITLE: Download and notify users of new releases  
+DESC: When a new/updated version or release of the software is released, the user should recieve an email notifying them. The download of the new release should be done through the group website or a direct link  
+RAT: In order for a user to download a new/update release  
+DEP: FR1  
 
 **3.2.1 Server Client Connection:**  
 > - Server must be able receive client communications.
