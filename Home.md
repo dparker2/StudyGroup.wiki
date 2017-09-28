@@ -51,6 +51,12 @@ Login page, profile page, chat page, study page, etc etc
 > - DEPENDENT ON: 3.1.3
 
 ### 3.2 Functional Requirements 
+ID: FR1
+TITLE: Download desktop software
+DESC: A user should be able to download the software through either a direct download link or through the group website.
+RAT: in order for a user to download the software
+DEP: None
+
 **3.2.1 Server Client Connection:**  
 > - Server must be able receive client communications.
 > - Server must be able to send replies.  
