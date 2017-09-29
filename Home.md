@@ -71,13 +71,13 @@ DEP: FR1
 
 ID: FR4  
 TITLE: User log-in  
-DESC: Given that a user has registered, then the user should be able to log in to the client. the log in informatio will be stored in a database and in the future the user will be required to submit their information.  
+DESC: Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
 RAT: in order for a user to register through the client.  
 DEP: FR1, FR3  
   
 ID: FR5  
 TITLE: Retrieve password  
-DESC: Given that a user has registered, then the user should be able to retrieve his/her password by email.  
+DESC: Given that a user has registered, then the user should be able to retrieve their password by email.  
 RAT: In order for a user to retrieve his/her password.  
 DEP: FR1  
   
@@ -101,9 +101,33 @@ DEP: FR6
   
 ID: FR9  
 TITLE: Searching for a group  
-DESC: There should be a search bar on the starting client page a user can interact with. by entering a username or a keyword, the user can limit the list of groups as they desire.  
+DESC: There should be a search bar on the starting client page a user can interact with. By entering a username or a keyword, the user should be able to limit the list of groups as they desire.  
 RAT: In order for a user to search for a group.  
-DEP: FR6
+DEP: FR6  
+  
+ID: FR10  
+TITLE: Chatroom  
+DESC: There should be a scrolling chatroom available to each individual group. A user may type in the chatbar, and upon pressing enter whatever they typed will be stored in a database and become visible to every user in the group.  
+RAT: Functionality of a group chatroom.  
+DEP: FR6  
+  
+ID: FR11  
+TITLE: Personal Message  
+DESC: A user should be able to message another user individually. Upon sending a private message (PM), a separate chatroom should open between the two users.  
+RAT: Functionality of private messaging.  
+DEP: FR4  
+  
+ID: FR12  
+TITLE: Whiteboard  
+DESC: There should be an optional additional screen of the group room taken up by a whiteboard. Users of the group can write and draw on the whiteboard at will, where their input will be shown to all members of the group.  
+RAT: Functionality of whiteboards.  
+DEP: FR6  
+  
+ID: FR13  
+TITLE: Flashcards  
+DESC: There should be an optional additional screen of the group room taken up by flashcards. Users of the group should be able to  write on either side of multiple cards, and make them available to the rest of the group.  
+RAT: Functionality of flashcards.  
+DEP: FR6  
 
 **3.2.1 Server Client Connection:**  
 > - Server must be able receive client communications.
