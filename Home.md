@@ -51,36 +51,37 @@ Login page, profile page, chat page, study page, etc etc
 > - DEPENDENT ON: 3.1.3
 
 ### 3.2 Functional Requirements 
-_ID_: FR1  
+_ID:_ FR1  
 **Download desktop software** 
-> - _Description_: A user should be able to download the software through either a direct download link or through the group website.  
-> - _Rational_: In order for a user to download the software  
-> - _Dependencies_: None  
+> - _Description:_ A user should be able to download the software through either a direct download link or through the group website.  
+> - _Rationale:_ In order for a user to download the software  
+> - _Dependencies:__ None  
   
-_ID_: FR2  
+_ID:_ FR2  
 **User registration** 
-_Description_: Given that a user has downloaded the software, then the user should be able to register through the client. The user must provide username, password, and email address.  
-_Rational_: In order for a user to register through the client.  
-_Dependencies_: FR1  
+> - _Description:_ Given that a user has downloaded the software, then the user should be able to register through the client. The user must provide username, password, and email address.  
+> - _Rationale:_ In order for a user to register through the client.  
+> - _Dependencies:_ FR1  
 
-_ID_: FR3  
+_ID:_ FR3  
 **User log-in** 
-_Description_: Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
-_Rational_: In order for a user to register through the client.  
-_Dependencies_: FR1, FR2 
+> - _Description:_ Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
+> - _Rationale:_ In order for a user to register through the client.  
+> - _Dependencies:_ FR2 
 
-_ID_: FR4  
+_ID:_ FR4  
 **Retrieve password** 
-_Description_: Given that a user has registered, then the user should be able to retrieve their password by email.  
-_Rational_: In order for a user to retrieve his/her password.  
-_Dependencies_: FR2  
+> - _Description:_ Given that a user has registered, then the user should be able to retrieve their password by email.  
+> - _Rationale:_ In order for a user to retrieve his/her password.  
+> - _Dependencies:_ FR2  
   
-ID: FR6  
-TITLE: Group join  
-DESC: A user should be able to access any public groups, or any private groups by using a password. The groups will by default have a chatroom, a whiteboard, and flashcards.  
-RAT: In order for a user to join a group.  
-DEP: FR4  
+_ID:_ FR5  
+**Group join ** 
+> - _Description:_ Given that a user is logged in, then the user should be able to access any group by using a password. The groups will by default have a chat room.  
+> - _Rationale:_ In order for a user to join a group.  
+DEP: FR3  
   
+##Still doing these?
 ID: FR7  
 TITLE: Public groups  
 DESC: A user should be able to join any group listed under 'public' from the main page of the client by left clicking on the groups name.  
