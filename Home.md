@@ -53,9 +53,9 @@ Login page, profile page, chat page, study page, etc etc
 ### 3.2 Functional Requirements 
 _ID_: FR1  
 **Download desktop software** 
-_Description_: A user should be able to download the software through either a direct download link or through the group website.  
-_Rational_: In order for a user to download the software  
-_Dependencies_: None  
+> - _Description_: A user should be able to download the software through either a direct download link or through the group website.  
+> - _Rational_: In order for a user to download the software  
+> - _Dependencies_: None  
   
 _ID_: FR2  
 **User registration** 
