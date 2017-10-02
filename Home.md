@@ -23,7 +23,7 @@ The client is the user interactive experience. This is the application that user
 This component is the intermediary between clients and the database. This software is responsible for processing all requests from all clients, interacting with the database if necessary, and then relaying the relevant communications to the proper clients. The server is always running, listening on a chosen port for incoming TCP packets from clients. A popular language for server-side programming, PHP is chosen to fill this role.
 
 **2.1.3 The Database**  
-MySQL
+The database stores information for accounts, retaining group information, and chats. This component is interacted with by the server, and instructions are passed through PHP MySQLi functions to it.
 
 ## 3. Requirements
 ### 3.1 UI Requirements
@@ -51,35 +51,29 @@ Login page, profile page, chat page, study page, etc etc
 > - DEPENDENT ON: 3.1.3
 
 ### 3.2 Functional Requirements 
-ID: FR1  
-TITLE: Download desktop software  
-DESC: A user should be able to download the software through either a direct download link or through the group website.  
-RAT: in order for a user to download the software  
-DEP: None  
+_ID_: FR1  
+**Download desktop software** 
+_Description_: A user should be able to download the software through either a direct download link or through the group website.  
+_Rational_: In order for a user to download the software  
+_Dependencies_: None  
   
-ID: FR2  
-TITLE: Download and notify users of new releases  
-DESC: When a new/updated version or release of the software is released, the user should recieve an email notifying them. The download of the new release should be done through the group website or a direct link  
-RAT: In order for a user to download a new/update release  
-DEP: FR1  
-  
-ID: FR3  
-TITLE: User registration  
-DESC: Given tht a user has downloaded the software, then the user should be able to register through the client. The user must provide username, passowrd, and email address.  
-RAT: In order for a user to register through the client.  
-DEP: FR1  
+_ID_: FR2  
+**User registration** 
+_Description_: Given that a user has downloaded the software, then the user should be able to register through the client. The user must provide username, password, and email address.  
+_Rational_: In order for a user to register through the client.  
+_Dependencies_: FR1  
 
-ID: FR4  
-TITLE: User log-in  
-DESC: Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
-RAT: in order for a user to register through the client.  
-DEP: FR1, FR3  
-  
-ID: FR5  
-TITLE: Retrieve password  
-DESC: Given that a user has registered, then the user should be able to retrieve their password by email.  
-RAT: In order for a user to retrieve his/her password.  
-DEP: FR1  
+_ID_: FR3  
+**User log-in** 
+_Description_: Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
+_Rational_: In order for a user to register through the client.  
+_Dependencies_: FR1, FR2 
+
+_ID_: FR4  
+**Retrieve password** 
+_Description_: Given that a user has registered, then the user should be able to retrieve their password by email.  
+_Rational_: In order for a user to retrieve his/her password.  
+_Dependencies_: FR2  
   
 ID: FR6  
 TITLE: Group join  
