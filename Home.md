@@ -76,12 +76,12 @@ _ID:_ FR4
 > - _Dependencies:_ FR2  
   
 _ID:_ FR5  
-**Group join ** 
+**Group join** 
 > - _Description:_ Given that a user is logged in, then the user should be able to access any group by using a password. The groups will by default have a chat room.  
 > - _Rationale:_ In order for a user to join a group.  
-DEP: FR3  
+> - _Dependencies: FR3  
   
-##Still doing these?
+## Still doing these?
 ID: FR7  
 TITLE: Public groups  
 DESC: A user should be able to join any group listed under 'public' from the main page of the client by left clicking on the groups name.  
