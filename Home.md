@@ -23,7 +23,10 @@ The client is the user interactive experience. This is the application that user
 This component is the intermediary between clients and the database. This software is responsible for processing all requests from all clients, interacting with the database if necessary, and then relaying the relevant communications to the proper clients. The server is always running, listening on a chosen port for incoming TCP packets from clients. A popular language for server-side programming, PHP is chosen to fill this role.
 
 **2.1.3 The Database**  
-The database stores information for accounts, retaining group information, and chats. This component is interacted with by the server, and instructions are passed through PHP MySQLi functions to it.
+The database stores information for accounts, retaining group information, and chats. Chats must be stored so logging in from a different client does not affect the ability of the client to display chat history. This component is interacted with by the server, and instructions are passed through PHP MySQLi functions to it.
+
+### 2.2 Users
+This application has only one type of user. All users interact only with the client desktop application. The client must provide all the functionality for the user. Some examples of required functionality would be creating accounts, creating new groups, joining groups, and changing account information. These users must be able to also communicate with each other, and therefore client applications must be capable of transferring data through a server to each other.
 
 ## 3. Requirements
 ### 3.1 UI Requirements
@@ -55,106 +58,62 @@ _ID:_ FR1
 **Download desktop software** 
 > - _Description:_ A user should be able to download the software through either a direct download link or through the group website.  
 > - _Rationale:_ In order for a user to download the software  
-> - _Dependencies:__ None  
+> - _Dependency:__ None  
   
 _ID:_ FR2  
 **User registration** 
 > - _Description:_ Given that a user has downloaded the software, then the user should be able to register through the client. The user must provide username, password, and email address.  
 > - _Rationale:_ In order for a user to register through the client.  
-> - _Dependencies:_ FR1  
+> - _Dependency:_ FR1  
 
 _ID:_ FR3  
 **User log-in** 
 > - _Description:_ Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
-> - _Rationale:_ In order for a user to register through the client.  
-> - _Dependencies:_ FR2 
+> - _Rationale:_ In order for a user to log in through the client.  
+> - _Dependency:_ FR2 
 
 _ID:_ FR4  
 **Retrieve password** 
 > - _Description:_ Given that a user has registered, then the user should be able to retrieve their password by email.  
 > - _Rationale:_ In order for a user to retrieve his/her password.  
-> - _Dependencies:_ FR2  
+> - _Dependency:_ FR2  
   
 _ID:_ FR5  
+**Personal message**  
+> - _Description:_ Given that a user is logged in, the user should be able to send a private message (PM) to another user. Upon submitting a username and message, a separate chat room should open between the two users.  
+> - _Rationale:_ Functionality of private messaging.  
+> - _Dependency:_ FR3  
+  
+_ID:_ FR6  
 **Group join** 
 > - _Description:_ Given that a user is logged in, then the user should be able to access any group by using a password. The groups will by default have a chat room.  
 > - _Rationale:_ In order for a user to join a group.  
-> - _Dependencies: FR3  
+> - _Dependency:_ FR3  
   
-## Still doing these?
-ID: FR7  
-TITLE: Public groups  
-DESC: A user should be able to join any group listed under 'public' from the main page of the client by left clicking on the groups name.  
-RAT: In order for a user to join a public group.  
-DEP: FR6  
-
-ID: FR8  
-TITLE: Private groups  
-DESC: A user should be able to join a private group, listed underneath public groups, by left clicking on the group name and entering the password for that group.  
-RAT: In order for a user to join a private group  
-DEP: FR6  
+_ID:_ FR7  
+**Group creation**  
+> - _Description:_ Given that a user is logged in, then the user should be able to create a new group. After submitting the group name, the user should automatically join the group.  
+> - _Rationale:_ In order for a user to create a new group.  
+> - _Dependency:_ FR6  
   
-ID: FR9  
-TITLE: Searching for a group  
-DESC: There should be a search bar on the starting client page a user can interact with. By entering a username or a keyword, the user should be able to limit the list of groups as they desire.  
-RAT: In order for a user to search for a group.  
-DEP: FR6  
+_ID:_ FR8  
+**Chat room**  
+> - _Description:_ Given that a user is in a group, there should be a scrolling chat room available. A user may type in the chat bar, and upon pressing enter whatever they typed will be stored in a database and become visible to every user in the group.  
+> - _Rationale:_ Functionality of a group chat room.  
+> - _Dependency_ FR6  
   
-ID: FR10  
-TITLE: Chatroom  
-DESC: There should be a scrolling chatroom available to each individual group. A user may type in the chatbar, and upon pressing enter whatever they typed will be stored in a database and become visible to every user in the group.  
-RAT: Functionality of a group chatroom.  
-DEP: FR6  
+_ID:_ FR9  
+**Whiteboard**  
+> - _Description:_ There should be an optional additional screen of the group room taken up by a whiteboard. Users of the group can write and draw on the whiteboard at will, where their input will be shown to all members of the group.  
+> - _Rationale:_ Functionality of whiteboards.  
+> - _Dependency:_ FR6  
   
-ID: FR11  
-TITLE: Personal Message  
-DESC: A user should be able to message another user individually. Upon sending a private message (PM), a separate chatroom should open between the two users.  
-RAT: Functionality of private messaging.  
-DEP: FR4  
+_ID:_ FR10  
+**Flashcards**  
+> - _Description:_ There should be an optional additional screen of the group room taken up by flashcards. Users of the group should be able to  write on either side of multiple cards, and make them available to the rest of the group.  
+> - _Rationale:_ Functionality of flashcards.  
+> - _Dependency:_ FR6   
   
-ID: FR12  
-TITLE: Whiteboard  
-DESC: There should be an optional additional screen of the group room taken up by a whiteboard. Users of the group can write and draw on the whiteboard at will, where their input will be shown to all members of the group.  
-RAT: Functionality of whiteboards.  
-DEP: FR6  
-  
-ID: FR13  
-TITLE: Flashcards  
-DESC: There should be an optional additional screen of the group room taken up by flashcards. Users of the group should be able to  write on either side of multiple cards, and make them available to the rest of the group.  
-RAT: Functionality of flashcards.  
-DEP: FR6  
-
-**3.2.1 Server Client Connection:**  
-> - Server must be able receive client communications.
-> - Server must be able to send replies.  
-
-**3.2.2 Server Database Commands:**
-> - Server must be able to use MYSQL to check database contents.
-> - Server must be able to insert/delete into/from database.  
-
-**3.2.3 Account Creation/Login:**  
-> - User must be able to use UI to create accounts.  
-> - User must also be able to use UI to login.  
-> - DEPENDENT ON: 3.2.1 & 3.2.2  
-
-**3.2.4 Group Creation:**
-> - Server must be able to put people into groups and support chat in group.
-> - Database must be able to 
-
-**3.2.2 Peer-To-Peer Chatting:**  
-> - Students will be able to chat with other students  
-> - Chats will be saved for the ability to reference back.  
-
-**3.2.3 Group Chatting:**  
-> - Students will also be able to chat within a group while using the provided study tools.  
-> - Group chats will also be saved for the ability to reference back.  
-
-**3.2.4 Flash cards:**  
-> - Students will be able to create sets of flash cards in order to test knowledge.  
-
-**3.2.5 White boards:** 
-> - Students will be able to use a white board in order to provide real time examples and solutions  
-
 ### 3.3 Performance Requirements
 **3.3.1 Be fast:**  
 > - An example of a performance thing.  
