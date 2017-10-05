@@ -116,8 +116,7 @@ _ID:_ FR10
   
 ### 3.3 Performance Requirements
 **3.3.1 Be fast:**  
-> - An example of a performance thing.  
-> - Idk what to put here.  
+> - The wait time between interacting with the User Interface and receiving a response needs to be as short as possible for a fluid user experience. This requires clean, efficient servers to relay information between the application and the database. 
 
 ## 4. Prioritization
 ### 4.1 Priority by Role
