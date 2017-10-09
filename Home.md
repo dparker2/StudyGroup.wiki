@@ -48,34 +48,65 @@ This application has only one type of user. All users interact only with the cli
 ## 3. Requirements
 ### 3.1 UI Requirements
 Login page, profile page, chat page, study page, etc etc  
-**3.1.1 Login/Create Account Page:**  
-> - First page of window to be displayed to the user.
-> - Must contain appropriate UI to login and create accounts.
+_ID:_ UIR1  
+**Main window:** 
+> - _Description:_ Given that a user has downloaded and started the program, a window must be displayed to the user.  
+> - _Rationale:_ In order for the user to see a UI.  
+> - _Dependency:_ None.  
 
-**3.1.2 Friends List:**  
-> - Must be an area of UI dedicated to displaying user's friend's list.
-> - DEPENDENT ON: 3.1.1
+_ID:_ UIR2  
+**Login/Create account page:** 
+> - _Description:_ Given that a main window has opened, the first page displayed by the window should be a page that allows a user to either log in, or to create a new account.  
+> - _Rationale:_ In order for the user to see how to log in or create an account.  
+> - _Dependency:_ UIR1  
 
-**3.1.3 Home Page:**  
-> - Area with list of joined groups.
-> - Buttons to create or join groups.
-> - Welcome/Get Started Tab.
-> - DEPENDENT ON: 3.1.1
+_ID:_ UIR3  
+**Main page:**  
+> - _Description:_ Given that a user has logged in, the login/create account page should change into a main page where all other functionality of the program can be held.  
+> - _Rationale:_ In order for the UI to have space for the main functionality.  
+> - _Dependency:_ UIR2  
 
-**3.1.4 Groups Tab:**
-> - Display list of groups returned from server
-> - DEPENDENT ON: 3.1.3
+_ID:_ UIR4  
+**Group buttons and inputs:**
+> - _Description:_ Given that the UI is on the main page, there must be buttons that allow a user to join or create a group that depend on text inputs also available.  
+> - _Rationale:_ In order for the UI to support joining and creating groups.  
+> - _Dependency:_ UIR3  
 
-**3.1.4 Whiteboard Study Area:**  
-> - An area of UI must be able to be drawn in by every user in group.
-> - DEPENDENT ON: 3.1.3
+_ID:_ UIR5  
+**Group widget:**  
+> - _Description:_ Given that a user has joined or created a group, a group widget must open within the main page that facilitates all the group functionality required.  
+> - _Rationale:_ In order for groups to be supported in the UI.  
+> - _Dependency:_ UIR4
+
+_ID:_ UIR6  
+**Group chat:**  
+> - _Description:_ Given that the group widget is displayed, there must be a chat area with a chat box and text input area.  
+> - _Rationale:_ In order for chats to be supported in the UI.  
+> - _Dependency:_ UIR5  
+
+_ID:_ UIR7  
+**Users online list:**
+> - _Description:_ Given that the group widget is displayed, there must be an area where all online users are displayed.  > - _Rationale:_ In order for online users to be seen in the UI.
+> - _Dependency:_ UIR5  
+
+_ID:_ UIR8  
+**Whiteboard:**  
+> - _Description:_ Given that the group widget is displayed, there must be an area where all users may draw.  
+> - _Rationale:_ In order for whiteboards to be supported in the UI.
+> - _Dependency:_ UIR5  
+
+_ID:_ UIR9  
+**Flash cards:**
+> - _Description:_ Given that the group widget is displayed, there must be an area where users may use flashcards.  
+> - _Rationale:_ In order for flash cards to be supported in the UI.
+> - _Dependency:_ UIR5  
 
 ### 3.2 Functional Requirements 
 _ID:_ FR1  
 **Download desktop software** 
 > - _Description:_ A user should be able to download the software through either a direct download link or through the group website.  
 > - _Rationale:_ In order for a user to download the software  
-> - _Dependency:__ None  
+> - _Dependency:_ None  
   
 _ID:_ FR2  
 **User registration** 
