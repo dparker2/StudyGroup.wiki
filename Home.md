@@ -20,10 +20,27 @@ There are three main components to this product: the client, the server, and the
 The client is the user interactive experience. This is the application that users download and is the direct line of interaction for the user with the rest of the components, including other clients. The client has the role of initiating communication with the server. Since the client's responsibility stems from user interaction, a GUI is an essential component of the client and everything else must be built around it. Furthermore, as the direct line to the user, performance is key. For these reasons Qt C++, a powerful GUI development framework, is chosen to expedite these development needs.
 
 **2.1.2 The Server**  
-This component is the intermediary between clients and the database. This software is responsible for processing all requests from all clients, interacting with the database if necessary, and then relaying the relevant communications to the proper clients. The server is always running, listening on a chosen port for incoming TCP packets from clients. A popular language for server-side programming, PHP is chosen to fill this role.
+This component is the intermediary between clients and the database. This software is responsible for processing all requests from all clients, interacting with the database if necessary, and then relaying the relevant communications to the proper clients. The server is always running, listening on a chosen port for incoming TCP data from clients. A popular language for server-side programming, PHP is chosen to fill this role.
+
+The server must be able to keep track of all users currently logged in, all groups created and users currently in each group, and handle implement all the logic required for interaction between clients. The database is instrumental in allowing this to happen.
 
 **2.1.3 The Database**  
-The database stores information for accounts, retaining group information, and chats. Chats must be stored so logging in from a different client does not affect the ability of the client to display chat history. This component is interacted with by the server, and instructions are passed through PHP MySQLi functions to it.
+The database stores information for accounts, retaining group information, and chats. Chats must be stored so logging in from a different client does not affect the ability of the client to display chat history. This component is interacted with by the server, and instructions are passed through PHP MySQLi functions to it. The database will also store real-time information such as current users in each group, and online users.
+
+Example account storage table:  
+  
+| Username  | Pass      | Email                        | Status | 
+|-----------|-----------|------------------------------|--------|
+| Testuser1 | testpass  | example<i></i>@email.com     | Online |
+| Usertest2 | pass123   | another<i></i>@example.com   | Offline|
+
+Example group table:  
+  
+| CreatorName | userList | user | Clock | Message |
+|-------------|----------|------|-------|---------|
+| iMadeDis | iMadeDis | iMadeDis | 1:46 PM | Welcome everyone! |
+| NULL | SecondUser | SecondUser | 1:47 PM | Thanks for inviting. |
+| NULL | NULL | iMadeDis | 1:50 PM | Is anyone else coming? |
 
 ### 2.2 Users
 This application has only one type of user. All users interact only with the client desktop application. The client must provide all the functionality for the user. Some examples of required functionality would be creating accounts, creating new groups, joining groups, and changing account information. These users must be able to also communicate with each other, and therefore client applications must be capable of transferring data through a server to each other.
