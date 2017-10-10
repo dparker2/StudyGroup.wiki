@@ -1,5 +1,5 @@
 # StudyGroup - CSCI 150 Fall 2017 Project
-[1. Introduction  | 1. Introduction]   
+[[1. Introduction  | test]]  
 ## 1. Introduction
 ### 1.1 Purpose
 StudyGroup is a desktop application that allows students to study together no matter where they are. This wiki serves as a collection of requirements for the development of this software. These requirements are to aid in the development of the app by providing a proper outline of priorities to be followed during various stages of development.
