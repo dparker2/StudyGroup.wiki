@@ -1,13 +1,12 @@
 # StudyGroup - CSCI 150 Fall 2017 Project
 [[1. Introduction | Home#intro]]  
-[[2. Description | Home]]  
+[[2. Description | Home#description]]  
 [[3. Requirements | Home]]  
 	* [[3.1 UI Requirements | Home]]    
 	* [[3.2 Functional Requirements | Home]]   
 	* [[3.3 Performance Requirements | Home]]  
 [[4. Prioritization | Home]]  
-## 1. Introduction
-<a name="intro"></a>
+## <a name="intro"></a>1. Introduction
 ### 1.1 Purpose
 StudyGroup is a desktop application that allows students to study together no matter where they are. This wiki serves as a collection of requirements for the development of this software. These requirements are to aid in the development of the app by providing a proper outline of priorities to be followed during various stages of development.
 
@@ -19,7 +18,7 @@ Every user first makes an account and connects their StudyGroup client to the se
 ### 1.3 Overview
 This wiki first covers an in-depth description of the aspects of the project's scope. Sections are broken down to better illustrate the purpose and concept behind the application. In the next section specific design, functional, and performance requirements are presented. These requirements are given with dependencies in mind. This section serves as a reference for the developers to follow during development. Finally, a breakdown of feature priorities are given. This provides the expected flow of the development and testing phases.
 
-## 2. Description
+## <a name="description"></a>2. Description
 ### 2.1 Product Components  
 There are three main components to this product: the client, the server, and the database.  
  ![](https://i.imgur.com/1zCqTWO.png)
