@@ -1,5 +1,5 @@
 # StudyGroup - CSCI 150 Fall 2017 Project
-[[1. Introduction | #intro]]  
+[[1. Introduction | Home#intro]]  
 [[2. Description | Home]]  
 [[3. Requirements | Home]]  
 	* [[3.1 UI Requirements | Home]]    
