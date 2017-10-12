@@ -1,12 +1,12 @@
 # StudyGroup - CSCI 150 Fall 2017 Project
-[1. Introduction](#intro)  
-[2. Description](#description)  
-[3. Requirements](#requirements)  
-	* [3.1 UI Requirements](#ui-req)    
-	* [3.2 Functional Requirements](#functional-req)   
-	* [3.3 Non-Functional Requirements](#nonfunctional-req)  
-[4. Prioritization](#prioritization)  
-## <a name="intro"></a>1. Introduction
+[[1. Introduction | Home]]  
+[[2. Description | Home]]  
+[[3. Requirements | Home]]  
+	* [[3.1 UI Requirements | Home]]    
+	* [[3.2 Functional Requirements | Home]]   
+	* [[3.3 Performance Requirements | Home]]  
+[[4. Prioritization | Home]]  
+## 1. Introduction
 ### 1.1 Purpose
 StudyGroup is a desktop application that allows students to study together no matter where they are. This wiki serves as a collection of requirements for the development of this software. These requirements are to aid in the development of the app by providing a proper outline of priorities to be followed during various stages of development.
 
@@ -18,7 +18,7 @@ Every user first makes an account and connects their StudyGroup client to the se
 ### 1.3 Overview
 This wiki first covers an in-depth description of the aspects of the project's scope. Sections are broken down to better illustrate the purpose and concept behind the application. In the next section specific design, functional, and performance requirements are presented. These requirements are given with dependencies in mind. This section serves as a reference for the developers to follow during development. Finally, a breakdown of feature priorities are given. This provides the expected flow of the development and testing phases.
 
-## <a name="description"></a>2. Description
+## 2. Description
 ### 2.1 Product Components  
 There are three main components to this product: the client, the server, and the database.  
  ![](https://i.imgur.com/1zCqTWO.png)
@@ -52,8 +52,8 @@ Example group table:
 ### 2.2 Users
 This application has only one type of user. All users interact only with the client desktop application. The client must provide all the functionality for the user. Some examples of required functionality would be creating accounts, creating new groups, joining groups, and changing account information. These users must be able to also communicate with each other, and therefore client applications must be capable of transferring data through a server to each other.
 
-## 3. <a name="requirements"></a>Requirements
-### 3.1 <a name="ui-req"></a>UI Requirements
+## 3. Requirements
+### 3.1 UI Requirements
 Login page, profile page, chat page, study page, etc etc  
 _ID:_ UIR1  
 **Main window:** 
@@ -108,7 +108,7 @@ _ID:_ UIR9
 > - _Rationale:_ In order for flash cards to be supported in the UI.
 > - _Dependency:_ UIR5  
 
-### 3.2 <a name="functional-req"></a>Functional Requirements 
+### 3.2 Functional Requirements 
 _ID:_ FR1  
 **Download desktop software** 
 > - _Description:_ A user should be able to download the software through either a direct download link or through the group website.  
@@ -169,11 +169,11 @@ _ID:_ FR10
 > - _Rationale:_ Functionality of flashcards.  
 > - _Dependency:_ FR6   
   
-### 3.3 <a name="nonfunctional-req"></a>Non-Functional Requirements
+### 3.3 Performance Requirements
 **3.3.1 Be fast:**  
 > - The wait time between interacting with the User Interface and receiving a response needs to be as short as possible for a fluid user experience. This requires clean, efficient servers to relay information between the application and the database. 
 
-## 4. <a name="prioritization"></a>Prioritization
+## 4. Prioritization
 ### 4.1 Priority by Role
 Idk maybe like a table or something
 
