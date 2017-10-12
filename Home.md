@@ -179,9 +179,9 @@ Idk maybe like a table or something
 
 
 **Stretch Goals**  
-  -Voice  
+  -Friends List  
+  -Voice 
   -Video  
-  -Friends list  
   -A working program  
   -Good grades  
   -Sleep  
