@@ -108,6 +108,12 @@ _ID:_ UIR9
 > - _Rationale:_ In order for flash cards to be supported in the UI.
 > - _Dependency:_ UIR5  
 
+_ID:_ UIR10  
+**Microphone:**  
+> - _Description:_ Given that the group widget is displayed, there must be a button to activate/deactivate a microphone.  
+> - _Rationale:_ In order for a microphone to be toggled in the UI.
+> - _Dependency:_ UIR5
+
 ### 3.2 Functional Requirements 
 _ID:_ FR1  
 **Download desktop software** 
@@ -165,17 +171,43 @@ _ID:_ FR9
   
 _ID:_ FR10  
 **Flashcards**  
-> - _Description:_ There should be an optional additional screen of the group room taken up by flashcards. Users of the group should be able to  write on either side of multiple cards, and make them available to the rest of the group.  
+> - _Description:_ There should be an optional additional screen of the group room taken up by flashcards. Users of the group should be able to write on either side of multiple cards, and make them available to the rest of the group.  
 > - _Rationale:_ Functionality of flashcards.  
 > - _Dependency:_ FR6   
   
+_ID:_ FR11  
+**Voice Chat**  
+> - _Description:_ There should be an option to activate a microphone. Users should be able to both speak and hear others at the same time.  
+> - _Rationale:_ In order for users to communicate vocally with each other.  
+> - _Dependency:_ FR6  
+  
 ### 3.3 Performance Requirements
-**3.3.1 Be fast:**  
-> - The wait time between interacting with the User Interface and receiving a response needs to be as short as possible for a fluid user experience. This requires clean, efficient servers to relay information between the application and the database. 
-
+**3.3.1 Responsive UI:**  
+> - The wait time between interacting with the User Interface and receiving a response needs to be no more than 5 seconds for any action for a fluid user experience. This requires clean, efficient servers to relay information between the application and the database.  
+  
+**3.3.2 Network connectivity:**  
+> - All networking functions needs to take no longer than 5 seconds and time out if 5 seconds is reached.  
+  
+**3.3.3 Operating System compatibility:**  
+> - The application needs to be able to deploy to both Windows and MacOS.  
+  
+**3.3.4 Screen Size:**
+> - The application needs to be fully usable at a minimum of 800x600 screen size.
+  
 ## 4. Prioritization
-### 4.1 Priority by Role
-Idk maybe like a table or something
+### 4.1 Timeline by Role
+
+| Week | Back-end Goal | Front-end Goal |
+|------|---------|----------------|
+| 1-2 | Set up server and database<br />Plan and document back-end functional requirements | Download and setup Qt<br />Plan and document basic UI requirements |
+| 3 | Establish client-server connection and basic TCP protocols | Establish client-server connection and basic TCP protocols |
+| 4-5 | Login functionality<br />Login testing | Design UI layout<br />Implement login functionality<br />Login requirements testing |
+| 6-7 | Plan Group TCP protocols<br />Group creation and joining<br />Group functionality testing | Design Group UI<br />Implement Group creation and joining TCP protocols<br />Group functionality testing |
+| 8 | Establish chat and whiteboard TCP protocols | Establish chat, whiteboard, flash-cards TCP protocols |
+| 9-10 | Implement chat, whiteboard, flash-cards multi-user functionality | Develop chat-box, whiteboard, and flash-cards UI<br />Implement chat, whiteboard, and flash-cards TCP protocols |
+| 11 | Establish voice transmission TCP protocols<br />Implement transmitting voice data | Develop client microphone functionality<br />Implement voice TCP protocols |
+| 12 | Server/Database test-cases<br />Testing and debugging | UI test-cases<br />Testing and debugging<br />Design revisions |
+| 13 | Testing and debugging | Testing and debugging |
 
 
 **Stretch Goals**  
