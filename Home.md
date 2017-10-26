@@ -209,11 +209,3 @@ _ID:_ FR11
 | 12 | Server/Database test-cases<br />Testing and debugging | UI test-cases<br />Testing and debugging<br />Design revisions |
 | 13 | Testing and debugging | Testing and debugging |
 
-
-**Stretch Goals**  
-  -Friends List  
-  -Voice 
-  -Video  
-  -A working program  
-  -Good grades  
-  -Sleep  
