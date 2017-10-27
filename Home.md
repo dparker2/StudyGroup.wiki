@@ -2,9 +2,9 @@
 [1. Introduction](#intro)  
 [2. Description](#description)  
 [3. Requirements](#requirements)  
-	* [3.1 UI Requirements](#ui-req)    
-	* [3.2 Functional Requirements](#functional-req)   
-	* [3.3 Non-Functional Requirements](#nonfunctional-req)  
+	&nbsp;&nbsp; [3.1 UI Requirements](#ui-req)    
+	&nbsp;&nbsp; [3.2 Functional Requirements](#functional-req)   
+	&nbsp;&nbsp; [3.3 Non-Functional Requirements](#nonfunctional-req)  
 [4. Prioritization](#prioritization)   
 ## <a name="intro"></a>1. Introduction
 ### 1.1 Purpose
@@ -54,47 +54,48 @@ This application has only one type of user. All users interact only with the cli
 
 ## <a name="requirements"></a>3. Requirements
 ### <a name="ui-req"></a>3.1 UI Requirements
-Login page, profile page, chat page, study page, etc etc  
+Login page, profile page, chat page, study page, etc etc
+
 _ID:_ UIR1  
-**Main window:** 
-> - _Description:_ Given that a user has downloaded and started the program, a window must be displayed to the user.  
-> - _Rationale:_ In order for the user to see a UI.  
-> - _Dependency:_ None.  
+**Main window:**
+> * _Description:_ Given that a user has downloaded and started the program, a window must be displayed to the user.  
+> * _Rationale:_ In order for the user to see a UI.
+> * _Dependency:_ None.
 
-_ID:_ UIR2  
-**Login/Create account page:** 
-> - _Description:_ Given that a main window has opened, the first page displayed by the window should be a page that allows a user to either log in, or to create a new account.  
-> - _Rationale:_ In order for the user to see how to log in or create an account.  
-> - _Dependency:_ UIR1  
+&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR2  
+&nbsp;&nbsp;&nbsp;&nbsp;**Login/Create account page:** 
+>> - _Description:_ Given that a main window has opened, the first page displayed by the window should be a page that allows a user to either log in, or to create a new account.  
+>> - _Rationale:_ In order for the user to see how to log in or create an account.  
+>> - _Dependency:_ UIR1   
 
-_ID:_ UIR3  
-**Main page:**  
-> - _Description:_ Given that a user has logged in, the login/create account page should change into a main page where all other functionality of the program can be held.  
-> - _Rationale:_ In order for the UI to have space for the main functionality.  
-> - _Dependency:_ UIR2  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR3  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Main page:**  
+> >> - _Description:_ Given that a user has logged in, the login/create account page should change into a main page where all other functionality of the program can be held.  
+> >> - _Rationale:_ In order for the UI to have space for the main functionality.  
+> >> - _Dependency:_ UIR2  
 
-_ID:_ UIR4  
-**Group buttons and inputs:**
-> - _Description:_ Given that the UI is on the main page, there must be buttons that allow a user to join or create a group that depend on text inputs also available.  
-> - _Rationale:_ In order for the UI to support joining and creating groups.  
-> - _Dependency:_ UIR3  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR4  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group buttons and inputs:**
+>> >> - _Description:_ Given that the UI is on the main page, there must be buttons that allow a user to join or create a group that depend on text inputs also available.  
+>> >> - _Rationale:_ In order for the UI to support joining and creating groups.  
+>> >> - _Dependency:_ UIR3  
 
-_ID:_ UIR5  
-**Group widget:**  
-> - _Description:_ Given that a user has joined or created a group, a group widget must open within the main page that facilitates all the group functionality required.  
-> - _Rationale:_ In order for groups to be supported in the UI.  
-> - _Dependency:_ UIR4
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR5  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group widget:**  
+> >> >> - _Description:_ Given that a user has joined or created a group, a group widget must open within the main page that facilitates all the group functionality required.  
+> >> >> - _Rationale:_ In order for groups to be supported in the UI.  
+> >> >> - _Dependency:_ UIR4
 
-_ID:_ UIR6  
-**Group chat:**  
-> - _Description:_ Given that the group widget is displayed, there must be a chat area with a chat box and text input area.  
-> - _Rationale:_ In order for chats to be supported in the UI.  
-> - _Dependency:_ UIR5  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR6  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group chat:**  
+>> >> >> - _Description:_ Given that the group widget is displayed, there must be a chat area with a chat box and text input area.  
+>> >> >> - _Rationale:_ In order for chats to be supported in the UI.  
+>> >> >> - _Dependency:_ UIR5  
 
-_ID:_ UIR7  
-**Users online list:**
-> - _Description:_ Given that the group widget is displayed, there must be an area where all online users are displayed.  > - _Rationale:_ In order for online users to be seen in the UI.
-> - _Dependency:_ UIR5  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR7  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Users online list:**
+>> >> >> - _Description:_ Given that the group widget is displayed, there must be an area where all online users are displayed.  > - _Rationale:_ In order for online users to be seen in the UI.
+>> >> >> - _Dependency:_ UIR5  
 
 _ID:_ UIR8  
 **Whiteboard:**  
