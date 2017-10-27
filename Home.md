@@ -144,18 +144,18 @@ _ID:_ FR5
 > - _Description:_ Given that a user is logged in, the user should be able to send a private message (PM) to another user. Upon submitting a username and message, a separate chat room should open between the two users.  
 > - _Rationale:_ Functionality of private messaging.  
 > - _Dependency:_ FR3  
-  
+
 _ID:_ FR6  
-**Group join** 
-> - _Description:_ Given that a user is logged in, then the user should be able to access any group by using a password. The groups will by default have a chat room.  
-> - _Rationale:_ In order for a user to join a group.  
-> - _Dependency:_ FR3  
-  
-_ID:_ FR7  
 **Group creation**  
 > - _Description:_ Given that a user is logged in, then the user should be able to create a new group. After submitting the group name, the user should automatically join the group.  
 > - _Rationale:_ In order for a user to create a new group.  
-> - _Dependency:_ FR6  
+> - _Dependency:_ FR3 
+
+_ID:_ FR7  
+**Group join** 
+> - _Description:_ Given that a user is logged in, then the user should be able to access any group by using a password. The groups will by default have a chat room.  
+> - _Rationale:_ In order for a user to join a group.  
+> - _Dependency:_ FR6   
   
 _ID:_ FR8  
 **Chat room**  
