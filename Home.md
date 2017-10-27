@@ -68,52 +68,52 @@ _ID:_ UIR1
 >> - _Rationale:_ In order for the user to see how to log in or create an account.  
 >> - _Dependency:_ UIR1   
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR3  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Main page:**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR3  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Main page:**  
 > >> - _Description:_ Given that a user has logged in, the login/create account page should change into a main page where all other functionality of the program can be held.  
 > >> - _Rationale:_ In order for the UI to have space for the main functionality.  
 > >> - _Dependency:_ UIR2  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR4  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group buttons and inputs:**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR4  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group buttons and inputs:**
 >> >> - _Description:_ Given that the UI is on the main page, there must be buttons that allow a user to join or create a group that depend on text inputs also available.  
 >> >> - _Rationale:_ In order for the UI to support joining and creating groups.  
 >> >> - _Dependency:_ UIR3  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR5  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group widget:**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR5  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group widget:**  
 > >> >> - _Description:_ Given that a user has joined or created a group, a group widget must open within the main page that facilitates all the group functionality required.  
 > >> >> - _Rationale:_ In order for groups to be supported in the UI.  
 > >> >> - _Dependency:_ UIR4
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR6  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group chat:**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR6  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group chat:**  
 >> >> >> - _Description:_ Given that the group widget is displayed, there must be a chat area with a chat box and text input area.  
 >> >> >> - _Rationale:_ In order for chats to be supported in the UI.  
 >> >> >> - _Dependency:_ UIR5  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR7  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Users online list:**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR7  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Users online list:**
 >> >> >> - _Description:_ Given that the group widget is displayed, there must be an area where all online users are displayed.  > - _Rationale:_ In order for online users to be seen in the UI.
 >> >> >> - _Dependency:_ UIR5  
 
-_ID:_ UIR8  
-**Whiteboard:**  
-> - _Description:_ Given that the group widget is displayed, there must be an area where all users may draw.  
-> - _Rationale:_ In order for whiteboards to be supported in the UI.
-> - _Dependency:_ UIR5  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR8  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Whiteboard:**  
+>> >> >> - _Description:_ Given that the group widget is displayed, there must be an area where all users may draw.  
+>> >> >> - _Rationale:_ In order for whiteboards to be supported in the UI.
+>> >> >> - _Dependency:_ UIR5  
 
-_ID:_ UIR9  
-**Flash cards:**
-> - _Description:_ Given that the group widget is displayed, there must be an area where users may use flashcards.  
-> - _Rationale:_ In order for flash cards to be supported in the UI.
-> - _Dependency:_ UIR5  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR9  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Flash cards:**
+>> >> >> - _Description:_ Given that the group widget is displayed, there must be an area where users may use flashcards.  
+>> >> >> - _Rationale:_ In order for flash cards to be supported in the UI.
+>> >> >> - _Dependency:_ UIR5  
 
-_ID:_ UIR10  
-**Microphone:**  
-> - _Description:_ Given that the group widget is displayed, there must be a button to activate/deactivate a microphone.  
-> - _Rationale:_ In order for a microphone to be toggled in the UI.
-> - _Dependency:_ UIR5
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR10  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Microphone:**  
+>> >> >> - _Description:_ Given that the group widget is displayed, there must be a button to activate/deactivate a microphone.  
+>> >> >> - _Rationale:_ In order for a microphone to be toggled in the UI.
+>> >> >> - _Dependency:_ UIR5
 
 ### <a name="functional-req"></a>3.2 Functional Requirements 
 _ID:_ FR1  
@@ -122,65 +122,64 @@ _ID:_ FR1
 > - _Rationale:_ In order for a user to download the software  
 > - _Dependency:_ None  
   
-_ID:_ FR2  
-**User registration** 
-> - _Description:_ Given that a user has downloaded the software, then the user should be able to register through the client. The user must provide username, password, and email address.  
-> - _Rationale:_ In order for a user to register through the client.  
-> - _Dependency:_ FR1  
+&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR2  
+&nbsp;&nbsp;&nbsp;&nbsp;**User registration** 
+>> - _Description:_ Given that a user has downloaded the software, then the user should be able to register through the client. The user must provide username, password, and email address.  
+>> - _Rationale:_ In order for a user to register through the client.  
+>> - _Dependency:_ FR1  
 
-_ID:_ FR3  
-**User log-in** 
-> - _Description:_ Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
-> - _Rationale:_ In order for a user to log in through the client.  
-> - _Dependency:_ FR2 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR3  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**User log-in** 
+> >> - _Description:_ Given that a user has registered, then the user should be able to log in to the client. The log in information will be stored in a database and in the future the user will be required to submit their information.  
+> >> - _Rationale:_ In order for a user to log in through the client.  
+> >> - _Dependency:_ FR2 
 
-_ID:_ FR4  
-**Retrieve password** 
-> - _Description:_ Given that a user has registered, then the user should be able to retrieve their password by email.  
-> - _Rationale:_ In order for a user to retrieve his/her password.  
-> - _Dependency:_ FR2  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR4  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Retrieve password** 
+> >> - _Description:_ Given that a user has registered, then the user should be able to retrieve their password by email.  
+> >> - _Rationale:_ In order for a user to retrieve his/her password.  
+> >> - _Dependency:_ FR2  
   
-_ID:_ FR5  
-**Personal message**  
-> - _Description:_ Given that a user is logged in, the user should be able to send a private message (PM) to another user. Upon submitting a username and message, a separate chat room should open between the two users.  
-> - _Rationale:_ Functionality of private messaging.  
-> - _Dependency:_ FR3  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR5  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Personal message**  
+>> >> - _Description:_ Given that a user is logged in, the user should be able to send a private message (PM) to another user. Upon submitting a username and message, a separate chat room should open between the two users.  
+>> >> - _Rationale:_ Functionality of private messaging.  
+>> >> - _Dependency:_ FR3  
 
-_ID:_ FR6  
-**Group creation**  
-> - _Description:_ Given that a user is logged in, then the user should be able to create a new group. After submitting the group name, the user should automatically join the group.  
-> - _Rationale:_ In order for a user to create a new group.  
-> - _Dependency:_ FR3 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR6  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group creation**  
+>> >> - _Description:_ Given that a user is logged in, then the user should be able to create a new group. After submitting the group name, the user should automatically join the group.  
+>> >> - _Rationale:_ In order for a user to create a new group.  
+>> >> - _Dependency:_ FR3 
 
-_ID:_ FR7  
-**Group join** 
-> - _Description:_ Given that a user is logged in, then the user should be able to access any group by using a password. The groups will by default have a chat room.  
-> - _Rationale:_ In order for a user to join a group.  
-> - _Dependency:_ FR6   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR7  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Group join** 
+> >> >> - _Description:_ Given that a user is logged in, then the user should be able to access any group by using a password. The groups will by default have a chat room.  
+> >> >> - _Rationale:_ In order for a user to join a group.  
+> >> >> - _Dependency:_ FR6   
   
-_ID:_ FR8  
-**Chat room**  
-> - _Description:_ Given that a user is in a group, there should be a scrolling chat room available. A user may type in the chat bar, and upon pressing enter whatever they typed will be stored in a database and become visible to every user in the group.  
-> - _Rationale:_ Functionality of a group chat room.  
-> - _Dependency_ FR6  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR8  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Chat room**  
+> >> >> - _Description:_ Given that a user is in a group, there should be a scrolling chat room available. A user may type in the chat bar, and upon pressing enter whatever they typed will be stored in a database and become visible to every user in the group.  
+> >> >> - _Rationale:_ Functionality of a group chat room.  
+> >> >> - _Dependency_ FR6  
   
-_ID:_ FR9  
-**Whiteboard**  
-> - _Description:_ There should be an optional additional screen of the group room taken up by a whiteboard. Users of the group can write and draw on the whiteboard at will, where their input will be shown to all members of the group.  
-> - _Rationale:_ Functionality of whiteboards.  
-> - _Dependency:_ FR6  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR9  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Whiteboard**  > >> >> - _Description:_ There should be an optional additional screen of the group room taken up by a whiteboard. Users of the group can write and draw on the whiteboard at will, where their input will be shown to all members of the group.  
+> >> >> - _Rationale:_ Functionality of whiteboards.  
+> >> >> - _Dependency:_ FR6  
   
-_ID:_ FR10  
-**Flashcards**  
-> - _Description:_ There should be an optional additional screen of the group room taken up by flashcards. Users of the group should be able to write on either side of multiple cards, and make them available to the rest of the group.  
-> - _Rationale:_ Functionality of flashcards.  
-> - _Dependency:_ FR6   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR10  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Flashcards**  
+> >> >> - _Description:_ There should be an optional additional screen of the group room taken up by flashcards. Users of the group should be able to write on either side of multiple cards, and make them available to the rest of the group.  
+> >> >> - _Rationale:_ Functionality of flashcards.  
+> >> >> - _Dependency:_ FR6   
   
-_ID:_ FR11  
-**Voice Chat**  
-> - _Description:_ There should be an option to activate a microphone. Users should be able to both speak and hear others at the same time.  
-> - _Rationale:_ In order for users to communicate vocally with each other.  
-> - _Dependency:_ FR6  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR11  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Voice Chat**  
+> >> >> - _Description:_ There should be an option to activate a microphone. Users should be able to both speak and hear others at the same time.  
+> >> >> - _Rationale:_ In order for users to communicate vocally with each other.  
+> >> >> - _Dependency:_ FR6  
   
 ### <a name="nonfunctional-req"></a>3.3 Non-Functional Requirements
 **3.3.1 Responsive UI:**  
