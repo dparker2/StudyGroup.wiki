@@ -135,8 +135,9 @@ _ID:_ FR1
 > >> - _Dependency:_ FR2 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR4  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Retrieve password** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Security questions** 
 > >> - _Description:_ Given that a user has logged in, then the user should be able to pick a security question from a list and submit his/her personal answer.  
+> >> - _Rationale:_ In order for a user to set account security.  
 > >> - _Dependency:_ FR3
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_ID:_ FR5  
