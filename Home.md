@@ -216,3 +216,7 @@ _ID:_ FR1
 | 12 | Server/Database test-cases<br />Testing and debugging | UI test-cases<br />Testing and debugging<br />Design revisions |
 | 13 | Testing and debugging | Testing and debugging |
 
+## <a name="diagrams"></a>5. Diagrams
+### <a name="activity"></a>5.1 Activity Diagram
+As groups are the central part of this application, here is an activity diagram of the group processing part
+ ![](https://raw.githubusercontent.com/ParkerD559/UMLdiagrams/master/StudyGroupActivity.png)
