@@ -193,4 +193,5 @@ _ID:_ FR1
 | 12-13 | Testing and debugging | Testing and debugging |
 
 ## <a name="diagrams"></a>5. Diagrams
-### <a name="activity"></a>5.1 Activity Diagram
+### <a name="activity"></a>5.1 Use Case
+![](https://github.com/ParkerD559/UMLdiagrams/blob/master/StudyGroupUseCase.png?raw=true)
