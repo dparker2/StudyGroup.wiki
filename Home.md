@@ -167,16 +167,24 @@ _ID:_ FR1
   
 ### <a name="nonfunctional-req"></a>3.3 Non-Functional Requirements
 **3.3.1 Responsive UI:**  
-> - The wait time between interacting with the User Interface and receiving a response needs to be no more than 5 seconds for any action for a fluid user experience. This requires clean, efficient servers to relay information between the application and the database.  
+> - _Description:_ The wait time between interacting with the User Interface and receiving a response needs to be no more than 5 seconds for any action. 
+> - _Rationale:_ In order for a fluid and enjoyable user experience.  
   
 **3.3.2 Network connectivity:**  
-> - All networking functions needs to take no longer than 5 seconds and time out if 5 seconds is reached.  
+> - _Description:_ All networking functions needs to take no longer than 5 seconds and time out if 5 seconds is reached.  
+> - _Rationale:_ In order to prevent infinite blocking of networking.
   
 **3.3.3 Operating System compatibility:**  
-> - The application needs to be able to deploy to both Windows and MacOS.  
+> - _Description:_ The application needs to be able to deploy to both Windows and MacOS.  
+> - _Rationale:_ In order for the application to be available to users of both operating systems.
   
 **3.3.4 Screen Size:**
-> - The application needs to be fully usable at a minimum of 800x600 screen size.
+> - _Description:_ The application needs to be fully usable at a minimum of 1024x768 screen size.
+> - _Rationale:_ In order to support usability by users with low resolutions.
+
+**3.3.5 Whiteboard Draw:**
+> - _Description:_ The whiteboard should draw on the screen no less than once every 50ms while the user is drawing.
+> - _Rationale:_ In order for the user drawing experience to be responsive and fluid.
   
 ## <a name="prioritization"></a>4. Prioritization
 ### 4.1 Timeline by Role
