@@ -44,11 +44,14 @@ Example account storage table:
 
 Example group table:  
   
-| CreatorName | userList | user | Clock | Message |
-|-------------|----------|------|-------|---------|
-| iMadeDis | iMadeDis | iMadeDis | 1:46 PM | Welcome everyone! |
-| NULL | SecondUser | SecondUser | 1:47 PM | Thanks for inviting. |
-| NULL | NULL | iMadeDis | 1:50 PM | Is anyone else coming? |
+| Admin | userList | ipAddress | User | Clock | Message | Whiteboard
+|-------------|----------|------|-------|---------|---------|--------|
+| iMadeDis | NULL | NULL | NULL | NULL | NULL | NULL 
+| NULL | iMadeDis | 11.22.33.111| NULL | NULL | NULL | NULL |
+| NULL | SecondUser | 11.11.22.333 | NULL | NULL | NULL |  placeholder |
+| NULL | NULL | NULL |iMadeDis | 11-02-2017 01:30:22 | Welcome everyone! | % PNG *(a*(( |
+| NULL | NULL | NULL |SecondUser | 11-02-2017 01:40:21 | Thanks for inviting. | NULL | 
+| NULL | NULL | NULL |iMadeDis   | 11-02-2017 01:42:01| Is anyone else coming? | NULL |
 
 Example flashcard table:  
   
