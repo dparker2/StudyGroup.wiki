@@ -50,6 +50,14 @@ Example group table:
 | NULL | SecondUser | SecondUser | 1:47 PM | Thanks for inviting. |
 | NULL | NULL | iMadeDis | 1:50 PM | Is anyone else coming? |
 
+Example flashcard table:  
+  
+| id | user | side1 | side2 |
+|----|------|-------|-------|
+| 1 | iLoveCalc | Easiest thing ever? | Derivatives! |
+| 2 | iHateCalc | Toughest thing ever? | Integrals :( |
+| 3 | whatIsCalc | Derivative of 3x? | 3 |
+
 ### 2.2 Users
 This application has only one type of user. All users interact only with the client desktop application. The client must provide all the functionality for the user. Some examples of required functionality would be creating accounts, creating new groups, joining groups, and changing account information. These users must be able to also communicate with each other, and therefore client applications must be capable of transferring data through a server to each other.
 
