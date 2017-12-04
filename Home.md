@@ -214,4 +214,6 @@ _ID:_ FR1
 ## <a name="diagrams"></a>5. Diagrams
 ### <a name="activity"></a>5.1 Use Case
 ![](https://github.com/ParkerD559/UMLdiagrams/blob/master/StudyGroupUseCase.png?raw=true)  
- ![](https://i.imgur.com/a/ZfzCb.png)
+
+### <a name="activity"></a>5.2 Activity
+![](https://imgur.com/a/ZfzCb)
