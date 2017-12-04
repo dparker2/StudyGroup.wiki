@@ -216,4 +216,4 @@ _ID:_ FR1
 ![](https://github.com/ParkerD559/UMLdiagrams/blob/master/StudyGroupUseCase.png?raw=true)  
 
 ### <a name="activity"></a>5.2 Activity
-![](https://imgur.com/qVc1gDk)
+![](https://i.imgur.com/qVc1gDk.png)
