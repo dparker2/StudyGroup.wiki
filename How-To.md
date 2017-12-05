@@ -9,6 +9,7 @@ If you do not have a StudyGroup account, click on the "Sign Up" tab to sign up f
 ![](https://i.imgur.com/NrsUMom.png) <br><br>
 Enter in your desired credentials and hit register.<br>
 ![](https://i.imgur.com/EATLtlU.png) <br><br>
-After a successful registration, you should receive a confirmation email. <br>
+After a successful registration, you should receive a confirmation email. <br><br>
+
 
 
