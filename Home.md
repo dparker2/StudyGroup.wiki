@@ -75,8 +75,8 @@ _ID:_ UIR1
 > * _Dependency:_ None.
 
 &nbsp;&nbsp;&nbsp;&nbsp;_ID:_ UIR2  
-&nbsp;&nbsp;&nbsp;&nbsp;**Login/Create account page:** 
->> - _Description:_ Given that a main window has opened, the first page displayed by the window should be a page that allows a user to either log in, or to create a new account.  
+&nbsp;&nbsp;&nbsp;&nbsp;**Login/Create/recover account page:** 
+>> - _Description:_ Given that a main window has opened, the first page displayed by the window should be a page that allows a user to either log in, to create a new account, or to recover a username/password.  
 >> - _Rationale:_ In order for the user to see how to log in or create an account.  
 >> - _Dependency:_ UIR1   
 
