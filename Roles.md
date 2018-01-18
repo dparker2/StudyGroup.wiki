@@ -6,3 +6,6 @@
 -Garret  
 -Juan  
 -Fuller  
+
+**Scrum Master**  
+-Juan
